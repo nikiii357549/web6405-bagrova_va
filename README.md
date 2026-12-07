@@ -75,4 +75,4 @@
 - **Периодичность:** использование `setInterval` для обновления данных каждые 5 минут
 - **Сервер:** используется `mock-json-server` для имитации серверной части
 
-[Открыть сайт (GitHub Pages)](https://nikiii357549.github.io/web6405-bagrova_va/lab5/index.html)
+[Открыть сайт](https://nikiii357549.github.io/web6405-bagrova_va/lab5/index.html)
